@@ -3,6 +3,6 @@
 
 ### Project Level: Intermediate-Advanced
 ### Dataset: [Brain Tumor Images](https://www.kaggle.com/datasets/navoneel/brain-mri-images-for-brain-tumor-detection)
-### Main Libraries: Numpy, Padnas, Matplotlib, Keras
+### Main Libraries: NumPy, pandas, Matplotlib, Keras
 ### Project Overview: 
-This following project uses an image brain tumor dataset found on Kaggle for a deep learning classfication model. After creating the preprocessing function, the dataset can be increased to produce a better learning model. Utlizing the Keras Tensorflow libray, we make a convolutional neural network model to make classifications for the provided dataset.
+This project uses a brain tumor image dataset from Kaggle to train a deep-learning classification model. Image preprocessing and augmentation increase the available training examples. The project then uses Keras and TensorFlow to build a convolutional neural network that classifies images from the dataset.
